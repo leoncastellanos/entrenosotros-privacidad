@@ -3,202 +3,136 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Política de privacidad · Privacy Policy · Entre Nosotros</title>
-<meta name="description" content="Cómo trata la información la app Entre Nosotros: sin cuenta, sin anuncios y con tus datos solo en tu dispositivo.">
+<title>Entre Nosotros · Cartas para conversar en familia</title>
+<meta name="description" content="Entre Nosotros: cartas con preguntas para conversar en familia, en pareja y con amistades. App para Android, sin internet, sin cuenta y sin anuncios. Próximamente en Google Play.">
+<link rel="canonical" href="https://betweenus.sonoralab.net/">
+<link rel="alternate" hreflang="es" href="https://betweenus.sonoralab.net/">
+<link rel="alternate" hreflang="en" href="https://betweenus.sonoralab.net/en/">
+<link rel="alternate" hreflang="x-default" href="https://betweenus.sonoralab.net/">
+<meta property="og:title" content="Entre Nosotros · Cartas para conversar en familia">
+<meta property="og:description" content="Entre Nosotros: cartas con preguntas para conversar en familia, en pareja y con amistades. App para Android, sin internet, sin cuenta y sin anuncios. Próximamente en Google Play.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://betweenus.sonoralab.net/img/es-1-inicio.jpg">
+<link rel="icon" href="img/icono.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --teal: #25C1BA; --navy: #022F85; --yellow: #FDDE37; --ink: #1B1F3B; --muted: #545A78;
-    --bg: #F2FAFA; --surface: #FFFFFF; --outline: #D7E3EA;
-  }
-  * { box-sizing: border-box; }
-  body { margin: 0; background: var(--bg); color: var(--ink);
-         font: 400 1.0625rem/1.65 "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  header { background: var(--teal); padding: 2.5rem 1.25rem 3rem; }
-  .wrap { max-width: 46rem; margin: 0 auto; }
-  .brand { display: inline-block; background: var(--navy); border-radius: 1.25rem; padding: .5rem 1.25rem .7rem;
-           transform: rotate(-3deg); font: 700 2.25rem/1.05 "Fredoka", "Nunito", sans-serif; color: #fff; }
-  .brand span { display: block; color: var(--yellow); }
-  header p { margin: 1.25rem 0 0; font-weight: 800; color: var(--navy); font-size: 1.2rem; }
-  main { margin-top: -1.5rem; background: var(--bg); border-radius: 1.75rem 1.75rem 0 0; padding: 2rem 1.25rem 3rem; }
-  h1 { font: 700 2rem/1.2 "Fredoka", "Nunito", sans-serif; color: var(--navy); margin: 0 0 .5rem; }
-  h2 { font: 700 1.4rem/1.3 "Fredoka", "Nunito", sans-serif; color: var(--navy); margin: 2.25rem 0 .5rem; }
-  .meta { color: var(--muted); font-size: .95rem; margin: 0 0 1.5rem; }
-  .meta strong { color: var(--ink); }
-  ul { padding-left: 1.25rem; } li { margin: .25rem 0; }
-  .table { overflow-x: auto; background: var(--surface); border: 2px solid var(--outline); border-radius: 1rem; }
-  table { border-collapse: collapse; width: 100%; min-width: 34rem; font-size: .98rem; }
-  th, td { text-align: left; padding: .7rem .9rem; vertical-align: top; border-bottom: 1px solid var(--outline); }
-  th { color: var(--navy); font-weight: 800; }
-  tr:last-child td { border-bottom: 0; }
-  a { color: var(--navy); font-weight: 700; }
-  a:focus-visible { outline: 3px solid var(--navy); outline-offset: 2px; border-radius: .25rem; }
-  .note { background: #FFF8D6; border: 2px solid var(--navy); border-radius: 1rem; padding: .9rem 1.1rem; }
-  .lang { margin: 0 0 1.25rem; font-weight: 800; }
-  .lang a { margin-right: .75rem; }
-  hr { border: 0; border-top: 2px solid var(--outline); margin: 3rem 0 2rem; }
-  footer { text-align: center; color: var(--muted); font-size: .9rem; padding: 0 1.25rem 2.5rem; }
+  :root { --teal:#25C1BA; --teal-2:#3FCFC8; --navy:#022F85; --purple:#583BC7; --yellow:#FDDE37; --ink:#1B1F3B; --muted:#545A78; --bg:#F2FAFA; --surface:#FFFFFF; --outline:#D7E3EA; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:400 1.0625rem/1.65 "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color:var(--navy); font-weight:700; }
+  a:focus-visible { outline:3px solid var(--navy); outline-offset:2px; border-radius:.25rem; }
+  .wrap { max-width:68rem; margin:0 auto; padding:0 1.25rem; }
+  h1, h2, h3 { font-family:"Fredoka", "Nunito", sans-serif; color:var(--navy); }
+  header { background:var(--teal); padding:1.25rem 0 4.5rem; }
+  nav { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.75rem; font-weight:800; }
+  nav .home { display:flex; align-items:center; gap:.6rem; text-decoration:none; color:var(--navy); font:700 1.15rem "Fredoka", sans-serif; }
+  nav .home svg { width:2.25rem; height:2.25rem; }
+  nav .links { display:flex; flex-wrap:wrap; gap:1.1rem; }
+  nav .links a { text-decoration:none; }
+  nav .links a:hover { text-decoration:underline; }
+  .hero { display:flex; flex-wrap:wrap; gap:2.5rem; align-items:center; margin-top:2.75rem; }
+  .hero-text { flex:1 1 26rem; min-width:0; }
+  .kicker { display:inline-block; background:var(--navy); color:var(--yellow); font-weight:800; font-size:.9rem; padding:.3rem .85rem; border-radius:999px; }
+  .brand { display:inline-block; margin:1.1rem 0 0; background:var(--navy); border-radius:1.5rem; padding:.6rem 1.5rem .8rem; transform:rotate(-3deg); font:700 clamp(2.5rem, 7vw, 3.75rem)/1.02 "Fredoka", "Nunito", sans-serif; color:#fff; }
+  .brand span { display:block; color:var(--yellow); }
+  .tagline { margin:1.5rem 0 0; font:700 1.35rem/1.35 "Fredoka", sans-serif; color:var(--navy); }
+  .lead { margin:.75rem 0 0; font-size:1.15rem; color:var(--ink); max-width:36rem; }
+  .actions { display:flex; flex-wrap:wrap; align-items:center; gap:.9rem; margin-top:1.75rem; }
+  .play { display:inline-flex; align-items:center; gap:.75rem; background:#11161D; color:#fff; border-radius:.85rem; padding:.6rem 1.25rem .6rem 1rem; }
+  .play small { display:block; font-size:.75rem; color:#C9CED6; line-height:1.1; }
+  .play b { display:block; font:600 1.2rem/1.15 "Fredoka", sans-serif; }
+  .btn { display:inline-block; background:var(--surface); border:2px solid var(--navy); border-radius:.85rem; padding:.7rem 1.2rem; text-decoration:none; }
+  .hero-card { flex:1 1 18rem; min-width:0; display:flex; justify-content:center; }
+  .hero-card .card { width:100%; max-width:20rem; transform:rotate(4deg); background:var(--purple); border:4px solid var(--navy); border-radius:1.5rem; padding:.8rem; box-shadow:0 14px 30px rgba(2,47,133,.25); }
+  .hero-card .face { background:#fff; border-radius:1rem; padding:1.25rem; min-height:15rem; display:flex; flex-direction:column; gap:1rem; }
+  .chip { align-self:flex-start; background:var(--purple); color:#fff; font-weight:800; font-size:.85rem; padding:.25rem .8rem; border-radius:999px; }
+  .hero-card .q { flex:1; display:flex; align-items:center; font:700 1.4rem/1.3 "Fredoka", sans-serif; color:var(--navy); }
+  main { margin-top:-2rem; background:var(--bg); border-radius:2rem 2rem 0 0; padding:2.5rem 0 3rem; }
+  section { margin:0 0 3.5rem; }
+  h2 { font-size:clamp(1.6rem, 4vw, 2.1rem); line-height:1.2; margin:0 0 .5rem; }
+  .sub { margin:0 0 1.75rem; color:var(--muted); max-width:44rem; }
+  .shots { display:grid; grid-template-columns:repeat(auto-fit, minmax(10rem, 1fr)); gap:1.25rem; }
+  .shots figure { margin:0; min-width:0; }
+  .shots img { display:block; width:100%; height:auto; border-radius:1.25rem; border:3px solid var(--navy); background:var(--teal); }
+  .shots figcaption { margin-top:.6rem; text-align:center; font-size:.95rem; color:var(--muted); font-weight:700; }
+  .cols { display:grid; grid-template-columns:repeat(auto-fit, minmax(16rem, 1fr)); gap:1.25rem; }
+  .box { background:var(--surface); border:2px solid var(--outline); border-radius:1.25rem; padding:1.4rem 1.5rem; }
+  .box h3 { margin:0 0 .5rem; font-size:1.3rem; }
+  .box ul { margin:0; padding-left:1.2rem; } .box li { margin:.35rem 0; }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit, minmax(9rem, 1fr)); gap:1rem; margin:0 0 1.75rem; }
+  .stat { background:var(--navy); color:#fff; border-radius:1.25rem; padding:1rem 1.2rem; }
+  .stat b { display:block; font:700 2rem/1.1 "Fredoka", sans-serif; color:var(--yellow); }
+  .privacy { background:#FFF8D6; border:2px solid var(--navy); border-radius:1.25rem; padding:1.4rem 1.5rem; }
+  .privacy ul { margin:.5rem 0 1rem; padding-left:1.2rem; }
+  .projects { display:grid; grid-template-columns:repeat(auto-fit, minmax(18rem, 1fr)); gap:1.25rem; }
+  .project { display:flex; flex-direction:column; gap:.75rem; background:var(--surface); border:2px solid var(--outline); border-radius:1.25rem; padding:1.4rem 1.5rem; }
+  .project .head { display:flex; align-items:center; gap:.9rem; }
+  .project svg { width:3.25rem; height:3.25rem; flex:none; }
+  .project h3 { margin:0; font-size:1.35rem; line-height:1.2; }
+  .project .kind { font-size:.9rem; font-weight:800; color:var(--muted); }
+  .project p { margin:0; color:var(--ink); }
+  .project .more { margin-top:auto; display:flex; flex-wrap:wrap; gap:1rem; }
+  footer { border-top:2px solid var(--outline); padding:1.75rem 0 2.5rem; color:var(--muted); font-size:.95rem; }
+  footer .wrap { display:flex; flex-wrap:wrap; justify-content:space-between; gap:.75rem; }
 </style>
 </head>
 <body>
 <header>
   <div class="wrap">
-    <div class="brand" aria-label="Entre Nosotros">Entre<span>Nosotros</span></div>
-    <p>Una pregunta puede cambiar una conversación.</p>
+    <nav>
+      <a class="home" href="./"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 456 456"><defs><clipPath id="r"><rect width="456" height="456" rx="100"/></clipPath></defs><g clip-path="url(#r)"><rect width="456" height="456" fill="#25C1BA"/><circle cx="228" cy="228" r="170" fill="#3FCFC8"/><g transform="rotate(-8 228 228)"><rect x="138" y="108" width="180" height="240" rx="30" fill="#583BC7" stroke="#022F85" stroke-width="10"/><rect x="156" y="126" width="144" height="204" rx="18" fill="#6E52D9"/></g><path d="M168 196 H288 A22 22 0 0 1 310 218 V262 A22 22 0 0 1 288 284 H226 L196 310 V284 H168 A22 22 0 0 1 146 262 V218 A22 22 0 0 1 168 196 Z" fill="#FFFFFF" stroke="#022F85" stroke-width="8" stroke-linejoin="round"/><circle cx="192" cy="240" r="11" fill="#022F85"/><circle cx="228" cy="240" r="11" fill="#022F85"/><circle cx="264" cy="240" r="11" fill="#022F85"/><path d="M318 124 Q323 148 344 150 Q323 152 318 176 Q313 152 292 150 Q313 148 318 124 Z" fill="#FDDE37" stroke="#022F85" stroke-width="6" stroke-linejoin="round"/><path d="M146 300 L155 318 L175 321 L160.5 335 L164 355 L146 345.5 L128 355 L131.5 335 L117 321 L137 318 Z" fill="#FDDE37" stroke="#022F85" stroke-width="5" stroke-linejoin="round"/></g></svg>Entre Nosotros</a>
+      <div class="links"><a href="#capturas">Capturas</a><a href="#detalle">Detalle</a><a href="#proyectos">Otros proyectos</a><a href="privacidad/">Privacidad</a><a href="en/" lang="en">English</a></div>
+    </nav>
+    <div class="hero">
+      <div class="hero-text">
+        <span class="kicker">App para Android · Próximamente</span><br>
+        <h1 class="brand" aria-label="Entre Nosotros">Entre<span>Nosotros</span></h1>
+        <p class="tagline">Una pregunta puede cambiar una conversación.</p>
+        <p class="lead">Cartas con preguntas para conversar de verdad en familia, en pareja y con amistades. En la sobremesa, en el carro o antes de dormir, una pregunta cambia el “¿cómo te fue?” por una plática en la que todos se conocen mejor.</p>
+        <div class="actions">
+          <div class="play" role="img" aria-label="Próximamente en Google Play"><svg width="24" height="26" viewBox="0 0 26 28" aria-hidden="true"><path d="M1.2 0.6 L14.6 14 L1.2 27.4 C0.7 27.1 0.4 26.5 0.4 25.8 V2.2 C0.4 1.5 0.7 0.9 1.2 0.6 Z" fill="#00A0FF"/><path d="M19.1 9.5 L14.6 14 L1.2 0.6 C1.7 0.3 2.4 0.3 3 0.7 Z" fill="#00D26A"/><path d="M19.1 18.5 L3 27.3 C2.4 27.7 1.7 27.7 1.2 27.4 L14.6 14 Z" fill="#FF3A44"/><path d="M19.1 9.5 L24.2 12.3 C25.6 13.1 25.6 14.9 24.2 15.7 L19.1 18.5 L14.6 14 Z" fill="#FFC800"/></svg><span><small>Próximamente en</small><b>Google Play</b></span></div>
+          <a class="btn" href="privacidad/">Política de privacidad</a>
+        </div>
+      </div>
+      <div class="hero-card" aria-hidden="true"><div class="card"><div class="face"><span class="chip">Familia</span><div class="q">¿Qué detalle de alguien de la familia te alegra el día?</div></div></div></div>
+    </div>
   </div>
 </header>
-
 <main>
   <div class="wrap">
-    <p class="lang"><a href="#es" lang="es">Español</a> <a href="#en" lang="en">English version</a></p>
-    <section id="es">
-    <h1>Política de privacidad</h1>
-    <p class="meta">
-      <strong>Fecha de entrada en vigor:</strong> 16 de diciembre de 2026<br>
-      <strong>Responsable:</strong> Sonora Labs Hmo<br>
-      <strong>Contacto:</strong> sonoralabshmo@gmail.com
-    </p>
-
-    <p>Entre Nosotros es una app de cartas con preguntas para conversar en familia, en pareja y con amistades. La diseñamos para que funcione <strong>sin cuenta, sin anuncios y sin internet</strong>. Esta política explica qué información se usa, dónde se guarda y qué puedes hacer con ella.</p>
-
-    <h2>1. Información que no recopilamos</h2>
-    <p>No pedimos ni guardamos en ningún servidor:</p>
-    <ul>
-      <li>Nombre, correo electrónico, teléfono ni dirección.</li>
-      <li>Fecha de nacimiento ni edad exacta.</li>
-      <li>Tus respuestas, conversaciones, grabaciones o fotos.</li>
-      <li>Tu ubicación.</li>
-      <li>Identificadores de publicidad.</li>
-    </ul>
-    <p>La app no tiene registro ni inicio de sesión, no muestra anuncios y no usa herramientas de analítica ni de seguimiento.</p>
-
-    <h2>2. Información que se guarda solo en tu dispositivo</h2>
-    <p>Para que la app funcione, guardamos en la memoria de tu teléfono o tableta:</p>
-    <div class="table">
-      <table>
-        <thead><tr><th scope="col">Dato</th><th scope="col">Para qué</th><th scope="col">Dónde</th></tr></thead>
-        <tbody>
-          <tr><td>Cartas favoritas: identificador de la carta y fecha en que la guardaste</td><td>Mostrar tu lista de favoritos</td><td>En el dispositivo</td></tr>
-          <tr><td>Preferencias: idioma de la app, cartas por sesión y últimos filtros elegidos (categorías, temas, rangos de edad orientativos y niveles)</td><td>Preparar la siguiente sesión más rápido</td><td>En el dispositivo</td></tr>
-          <tr><td>Estado de la versión completa (si la desbloqueaste)</td><td>Mantener la versión completa sin conexión</td><td>En el dispositivo</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p>Los <strong>rangos de edad</strong> que eliges al preparar una sesión (por ejemplo, "7 a 9") solo sirven para escoger preguntas adecuadas. No piden la edad exacta de nadie ni se envían a ningún lugar.</p>
-    <p>Esta información <strong>no se envía a nosotros ni a terceros</strong>, y <strong>no se incluye en las copias de seguridad en la nube</strong> ni en la transferencia a otro dispositivo, porque las desactivamos a propósito.</p>
-
-    <h2>3. Compras dentro de la app (versión completa)</h2>
-    <p>La app es gratis. De forma opcional, puedes desbloquear la versión completa con <strong>un solo pago</strong> mediante <strong>Google Play</strong>.</p>
-    <ul>
-      <li><strong>Google Play</strong> procesa el pago con tu cuenta de Google. <strong>Nosotros no recibimos ni guardamos tus datos de pago</strong>, como tarjeta, dirección de facturación o nombre.</li>
-      <li>La app consulta a Google Play si la compra existe, para desbloquear el contenido o restaurarlo en otro dispositivo.</li>
-      <li>Para gestionar la compra, la app incluye la <strong>Google Play Billing Library</strong>, un componente de Google. Este componente necesita los permisos de acceso a internet y de estado de la red, y Google puede tratar datos relacionados con la compra según sus propias políticas. Puedes consultar la <a href="https://policies.google.com/privacy">Política de privacidad de Google</a> y las <a href="https://play.google.com/about/play-terms/">Condiciones de servicio de Google Play</a>.</li>
-    </ul>
-    <p>Fuera de las compras, la app no se conecta a internet.</p>
-
-    <h2>4. Niñas, niños y adolescentes</h2>
-    <p>La app está pensada para usarse en familia, también con menores de edad. Por eso:</p>
-    <ul>
-      <li>No pedimos ni recopilamos datos personales de nadie, menores incluidos.</li>
-      <li>No mostramos anuncios.</li>
-      <li>Las preguntas de la categoría Pareja son para mayores de 16 años.</li>
-      <li>Recomendamos que una persona adulta acompañe a los menores y decida si se hace la compra opcional. Google Play permite pedir aprobación para las compras desde su control parental (Family Link).</li>
-    </ul>
-
-    <h2>5. Tus opciones</h2>
-    <ul>
-      <li><strong>Borrar tus datos:</strong> en la app, ve a <strong>Ajustes → Borrar datos de este dispositivo</strong>. Esto elimina tus favoritos y preferencias. También se borran al desinstalar la app.</li>
-      <li><strong>Compras:</strong> puedes ver, gestionar o pedir el reembolso de tus compras en Google Play, según sus políticas.</li>
-    </ul>
-    <p>Como no guardamos datos tuyos en servidores, no tenemos información personal tuya que consultar, corregir o borrar. Aun así, puedes escribirnos para cualquier duda.</p>
-
-    <h2>6. Seguridad</h2>
-    <p>Tus favoritos y preferencias se quedan en el almacenamiento privado de la app, al que otras apps no pueden acceder. La compra la protege Google Play.</p>
-
-    <h2>7. Cambios a esta política</h2>
-    <p>Si cambia la forma en que la app trata la información (por ejemplo, si se agrega alguna función nueva), actualizaremos esta página y la fecha de entrada en vigor. Si el cambio es importante, también lo avisaremos en la app o en su ficha de Google Play.</p>
-
-    <h2>8. Contacto</h2>
-    <p class="note">Para cualquier pregunta sobre esta política o sobre tu privacidad, escríbenos a <strong>sonoralabshmo@gmail.com</strong>.</p>
+    <section id="capturas">
+      <h2>Así se ve</h2>
+      <p class="sub">Elige de qué hablar, prepara la sesión y pasen las cartas por turnos. Funciona sin internet, sin cuenta y sin anuncios.</p>
+      <div class="shots"><figure><img src="img/es-1-inicio.jpg" alt="Inicio: elige de qué hablar" width="540" height="1200" loading="lazy"><figcaption>Inicio: elige de qué hablar</figcaption></figure><figure><img src="img/es-2-categorias.jpg" alt="Categorías y temas" width="540" height="1200" loading="lazy"><figcaption>Categorías y temas</figcaption></figure><figure><img src="img/es-3-carta.jpg" alt="Una carta de conversación" width="540" height="1200" loading="lazy"><figcaption>Una carta de conversación</figcaption></figure><figure><img src="img/es-4-trivia.jpg" alt="Trivia con respuesta" width="540" height="1200" loading="lazy"><figcaption>Trivia con respuesta</figcaption></figure></div>
     </section>
-
-    <hr>
-
-    <section id="en" lang="en-US">
-    <h1>Privacy Policy</h1>
-    <p class="meta">
-      <strong>Effective date:</strong> December 16, 2026<br>
-      <strong>Data controller:</strong> Sonora Labs Hmo<br>
-      <strong>Contact:</strong> sonoralabshmo@gmail.com
-    </p>
-
-    <p>Entre Nosotros (called "Between Us" in English) is a question card app for conversations with family, partners and friends. We designed it to work <strong>without an account, without ads and without internet</strong>. This policy explains what information is used, where it is stored and what you can do with it.</p>
-
-    <h2>1. Information we don't collect</h2>
-    <p>We don't ask for or store on any server:</p>
-    <ul>
-      <li>Your name, email address, phone number or address.</li>
-      <li>Your date of birth or exact age.</li>
-      <li>Your answers, conversations, recordings or photos.</li>
-      <li>Your location.</li>
-      <li>Advertising identifiers.</li>
-    </ul>
-    <p>The app has no sign-up or login, shows no ads and doesn't use analytics or tracking tools.</p>
-
-    <h2>2. Information stored only on your device</h2>
-    <p>For the app to work, we store the following in your phone's or tablet's memory:</p>
-    <div class="table">
-      <table>
-        <thead><tr><th scope="col">Data</th><th scope="col">Purpose</th><th scope="col">Where</th></tr></thead>
-        <tbody>
-          <tr><td>Favorite cards: the card's identifier and the date you saved it</td><td>Show your favorites list</td><td>On the device</td></tr>
-          <tr><td>Preferences: app language, cards per session and the last filters you chose (categories, topics, approximate age ranges and levels)</td><td>Set up your next session faster</td><td>On the device</td></tr>
-          <tr><td>Full version status (if you unlocked it)</td><td>Keep the full version available offline</td><td>On the device</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <p>The <strong>age ranges</strong> you choose when setting up a session (for example, "7 to 9") are only used to pick suitable questions. They don't ask for anyone's exact age and aren't sent anywhere.</p>
-    <p>This information <strong>is not sent to us or to third parties</strong>, and <strong>is not included in cloud backups</strong> or in transfers to another device, because we deliberately turned those off.</p>
-
-    <h2>3. In-app purchases (full version)</h2>
-    <p>The app is free. Optionally, you can unlock the full version with <strong>a single payment</strong> through <strong>Google Play</strong>.</p>
-    <ul>
-      <li><strong>Google Play</strong> processes the payment with your Google account. <strong>We don't receive or store your payment details</strong>, such as your card, billing address or name.</li>
-      <li>The app checks with Google Play whether the purchase exists, to unlock the content or restore it on another device.</li>
-      <li>To handle the purchase, the app includes the <strong>Google Play Billing Library</strong>, a Google component. This component needs the internet access and network state permissions, and Google may process purchase-related data under its own policies. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and the <a href="https://play.google.com/about/play-terms/">Google Play Terms of Service</a>.</li>
-    </ul>
-    <p>Apart from purchases, the app doesn't connect to the internet.</p>
-
-    <h2>4. Children and teens</h2>
-    <p>The app is meant to be used as a family, including with minors. That's why:</p>
-    <ul>
-      <li>We don't ask for or collect personal data from anyone, including minors.</li>
-      <li>We don't show ads.</li>
-      <li>The questions in the Couples category are for people 16 and older.</li>
-      <li>We recommend that an adult accompany minors and decide whether to make the optional purchase. Google Play lets you require approval for purchases through its parental controls (Family Link).</li>
-    </ul>
-
-    <h2>5. Your choices</h2>
-    <ul>
-      <li><strong>Delete your data:</strong> in the app, go to <strong>Settings → Clear data on this device</strong>. This removes your favorites and preferences. They are also deleted when you uninstall the app.</li>
-      <li><strong>Purchases:</strong> you can view, manage or request a refund for your purchases in Google Play, according to its policies.</li>
-    </ul>
-    <p>Because we don't store your data on servers, we have no personal information about you to review, correct or delete. Even so, you can write to us with any questions.</p>
-
-    <h2>6. Security</h2>
-    <p>Your favorites and preferences stay in the app's private storage, which other apps can't access. Your purchase is protected by Google Play.</p>
-
-    <h2>7. Changes to this policy</h2>
-    <p>If the way the app handles information changes (for example, if a new feature is added), we will update this page and its effective date. If the change is significant, we will also let you know in the app or on its Google Play listing.</p>
-
-    <h2>8. Contact</h2>
-    <p class="note">For any questions about this policy or your privacy, email us at <strong>sonoralabshmo@gmail.com</strong>.</p>
+    <section id="detalle">
+      <h2>Por qué la hicimos</h2>
+      <p class="sub">Entre el trabajo, la escuela y las pantallas, es fácil pasar el día juntos sin platicar de verdad. Entre Nosotros da el primer paso: una pregunta para que cada quien cuente algo de sí y los demás escuchen.</p>
+      <div class="stats"><div class="stat"><b>2,824</b>cartas</div><div class="stat"><b>5</b>categorías</div><div class="stat"><b>45</b>temas</div><div class="stat"><b>2</b>idiomas</div></div>
+      <div class="cols"><div class="box"><h3>En el día a día</h3><ul><li>Menos pantallas en la mesa y más plática entre padres e hijos.</li><li>Preguntas por edad, desde los 4 años, para que los niños participen.</li><li>Sesiones cortas que caben en una sobremesa, un trayecto o antes de dormir.</li><li>Temas para pareja (16+), para conocer la historia de vida de los abuelos y trivia para jugar en grupo.</li></ul></div><div class="box"><h3>Qué hace</h3><ul><li>Cinco categorías: Familia, Niños y adolescentes, Pareja, Historia de vida y Conocimiento general.</li><li>Filtros por tema, rango de edad y nivel de profundidad, del rompehielos a la conexión emocional.</li><li>Favoritos para volver a las cartas que más les gustaron, y trivia con respuesta.</li><li>Versión gratis con 1,060 cartas; la completa se desbloquea con un solo pago, sin suscripción.</li></ul></div><div class="box"><h3>Cómo está hecha</h3><ul><li>App nativa para Android con .NET MAUI y C#, arquitectura MVVM y un núcleo independiente de la interfaz.</li><li>Todo el contenido viaja dentro de la app: no necesita servidor ni conexión.</li><li>Interfaz y cartas en español e inglés, según el idioma del teléfono o el que elijas en Ajustes.</li><li>Especificación y decisiones de arquitectura escritas antes del código, con 283 pruebas automáticas.</li></ul></div></div>
+    </section>
+    <section>
+      <div class="privacy">
+        <h2>Tu privacidad</h2>
+        <ul><li>No pide cuenta, correo ni edad exacta.</li><li>No muestra anuncios ni usa analítica o rastreo.</li><li>Tus favoritos y preferencias se quedan en tu teléfono.</li><li>La compra opcional la procesa Google Play; no recibimos tus datos de pago.</li></ul>
+        <a href="privacidad/">Leer la política de privacidad completa</a>
+      </div>
+    </section>
+    <section id="proyectos">
+      <h2>Otros proyectos de SonoraLab</h2>
+      <p class="sub">Lo que hacemos para empresas también lo usamos en casa.</p>
+      <div class="projects"><article class="project"><div class="head"><svg viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="112" fill="#2C64C7"/><circle cx="256" cy="256" r="206" fill="#3A73DB"/><circle cx="318" cy="214" r="104" fill="#C77700"/><circle cx="318" cy="204" r="104" fill="#F2B231"/><circle cx="318" cy="204" r="80" fill="none" stroke="#DB9418" stroke-width="9"/><circle cx="226" cy="290" r="134" fill="#C77700"/><circle cx="226" cy="276" r="134" fill="#FFC93C"/><circle cx="226" cy="276" r="106" fill="none" stroke="#F0A81E" stroke-width="10"/><path d="M226 188v176" stroke="#A85F00" stroke-width="22" stroke-linecap="round"/><path d="M268 226c-12-18-36-26-56-22-20 4-32 18-30 34 3 22 30 26 50 31 22 6 40 14 40 36 0 20-20 34-44 34-22 0-40-10-50-26" fill="none" stroke="#A85F00" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/></svg><div><div class="kind">App web para familias</div><h3>Mesada familiar</h3></div></div><p>Los niños marcan sus tareas desde el celular y cada una se vuelve una estrella. Cada sábado hay corte automático: una parte va a su ahorro y el resto se les paga.</p><div class="more"><a href="https://tracker.sonoralab.net/conoce">Conocer Mesada familiar</a></div></article><article class="project"><div class="head"><svg viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="112" fill="#2F5D46"/><circle cx="256" cy="256" r="134" fill="none" stroke="#FFFFFF" stroke-width="15"/><text x="256" y="256" dy="0.35em" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="194" fill="#FFFFFF">$</text></svg><div><div class="kind">App web para el hogar</div><h3>Finanzas del hogar</h3></div></div><p>Captura de gastos desde el celular en segundos, presupuestos por categoría con avisos, y un corte mensual que concilia saldos y muestra cómo crece el patrimonio, en pesos y dólares.</p><div class="more"><a href="https://finanzas.sonoralab.net/conoce">Conocer Finanzas del hogar</a></div></article></div>
+      <p style="margin-top:1.25rem"><a href="https://sonoralab.net/#proyectos">Ver todos los proyectos en sonoralab.net</a></p>
     </section>
   </div>
 </main>
-
-<footer>Entre Nosotros · Política de privacidad · Privacy Policy</footer>
+<footer>
+  <div class="wrap">
+    <span>Entre Nosotros es un proyecto de <a href="https://sonoralab.net/">SonoraLab</a> · Hermosillo, Sonora, México</span>
+    <span>Contacto: <a href="mailto:sonoralabshmo@gmail.com">sonoralabshmo@gmail.com</a></span>
+  </div>
+</footer>
 </body>
 </html>

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Between Us (Entre Nosotros) · Conversation cards for families</title>
+<meta name="description" content="Between Us (Entre Nosotros): question cards for real conversations with family, partners and friends. Android app that works offline, with no account and no ads. Coming soon to Google Play.">
+<link rel="canonical" href="https://betweenus.sonoralab.net/en/">
+<link rel="alternate" hreflang="es" href="https://betweenus.sonoralab.net/">
+<link rel="alternate" hreflang="en" href="https://betweenus.sonoralab.net/en/">
+<link rel="alternate" hreflang="x-default" href="https://betweenus.sonoralab.net/">
+<meta property="og:title" content="Between Us (Entre Nosotros) · Conversation cards for families">
+<meta property="og:description" content="Between Us (Entre Nosotros): question cards for real conversations with family, partners and friends. Android app that works offline, with no account and no ads. Coming soon to Google Play.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://betweenus.sonoralab.net/img/en-1-home.jpg">
+<link rel="icon" href="../img/icono.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+  :root { --teal:#25C1BA; --teal-2:#3FCFC8; --navy:#022F85; --purple:#583BC7; --yellow:#FDDE37; --ink:#1B1F3B; --muted:#545A78; --bg:#F2FAFA; --surface:#FFFFFF; --outline:#D7E3EA; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--ink); font:400 1.0625rem/1.65 "Nunito", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  a { color:var(--navy); font-weight:700; }
+  a:focus-visible { outline:3px solid var(--navy); outline-offset:2px; border-radius:.25rem; }
+  .wrap { max-width:68rem; margin:0 auto; padding:0 1.25rem; }
+  h1, h2, h3 { font-family:"Fredoka", "Nunito", sans-serif; color:var(--navy); }
+  header { background:var(--teal); padding:1.25rem 0 4.5rem; }
+  nav { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.75rem; font-weight:800; }
+  nav .home { display:flex; align-items:center; gap:.6rem; text-decoration:none; color:var(--navy); font:700 1.15rem "Fredoka", sans-serif; }
+  nav .home svg { width:2.25rem; height:2.25rem; }
+  nav .links { display:flex; flex-wrap:wrap; gap:1.1rem; }
+  nav .links a { text-decoration:none; }
+  nav .links a:hover { text-decoration:underline; }
+  .hero { display:flex; flex-wrap:wrap; gap:2.5rem; align-items:center; margin-top:2.75rem; }
+  .hero-text { flex:1 1 26rem; min-width:0; }
+  .kicker { display:inline-block; background:var(--navy); color:var(--yellow); font-weight:800; font-size:.9rem; padding:.3rem .85rem; border-radius:999px; }
+  .brand { display:inline-block; margin:1.1rem 0 0; background:var(--navy); border-radius:1.5rem; padding:.6rem 1.5rem .8rem; transform:rotate(-3deg); font:700 clamp(2.5rem, 7vw, 3.75rem)/1.02 "Fredoka", "Nunito", sans-serif; color:#fff; }
+  .brand span { display:block; color:var(--yellow); }
+  .tagline { margin:1.5rem 0 0; font:700 1.35rem/1.35 "Fredoka", sans-serif; color:var(--navy); }
+  .lead { margin:.75rem 0 0; font-size:1.15rem; color:var(--ink); max-width:36rem; }
+  .actions { display:flex; flex-wrap:wrap; align-items:center; gap:.9rem; margin-top:1.75rem; }
+  .play { display:inline-flex; align-items:center; gap:.75rem; background:#11161D; color:#fff; border-radius:.85rem; padding:.6rem 1.25rem .6rem 1rem; }
+  .play small { display:block; font-size:.75rem; color:#C9CED6; line-height:1.1; }
+  .play b { display:block; font:600 1.2rem/1.15 "Fredoka", sans-serif; }
+  .btn { display:inline-block; background:var(--surface); border:2px solid var(--navy); border-radius:.85rem; padding:.7rem 1.2rem; text-decoration:none; }
+  .hero-card { flex:1 1 18rem; min-width:0; display:flex; justify-content:center; }
+  .hero-card .card { width:100%; max-width:20rem; transform:rotate(4deg); background:var(--purple); border:4px solid var(--navy); border-radius:1.5rem; padding:.8rem; box-shadow:0 14px 30px rgba(2,47,133,.25); }
+  .hero-card .face { background:#fff; border-radius:1rem; padding:1.25rem; min-height:15rem; display:flex; flex-direction:column; gap:1rem; }
+  .chip { align-self:flex-start; background:var(--purple); color:#fff; font-weight:800; font-size:.85rem; padding:.25rem .8rem; border-radius:999px; }
+  .hero-card .q { flex:1; display:flex; align-items:center; font:700 1.4rem/1.3 "Fredoka", sans-serif; color:var(--navy); }
+  main { margin-top:-2rem; background:var(--bg); border-radius:2rem 2rem 0 0; padding:2.5rem 0 3rem; }
+  section { margin:0 0 3.5rem; }
+  h2 { font-size:clamp(1.6rem, 4vw, 2.1rem); line-height:1.2; margin:0 0 .5rem; }
+  .sub { margin:0 0 1.75rem; color:var(--muted); max-width:44rem; }
+  .shots { display:grid; grid-template-columns:repeat(auto-fit, minmax(10rem, 1fr)); gap:1.25rem; }
+  .shots figure { margin:0; min-width:0; }
+  .shots img { display:block; width:100%; height:auto; border-radius:1.25rem; border:3px solid var(--navy); background:var(--teal); }
+  .shots figcaption { margin-top:.6rem; text-align:center; font-size:.95rem; color:var(--muted); font-weight:700; }
+  .cols { display:grid; grid-template-columns:repeat(auto-fit, minmax(16rem, 1fr)); gap:1.25rem; }
+  .box { background:var(--surface); border:2px solid var(--outline); border-radius:1.25rem; padding:1.4rem 1.5rem; }
+  .box h3 { margin:0 0 .5rem; font-size:1.3rem; }
+  .box ul { margin:0; padding-left:1.2rem; } .box li { margin:.35rem 0; }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit, minmax(9rem, 1fr)); gap:1rem; margin:0 0 1.75rem; }
+  .stat { background:var(--navy); color:#fff; border-radius:1.25rem; padding:1rem 1.2rem; }
+  .stat b { display:block; font:700 2rem/1.1 "Fredoka", sans-serif; color:var(--yellow); }
+  .privacy { background:#FFF8D6; border:2px solid var(--navy); border-radius:1.25rem; padding:1.4rem 1.5rem; }
+  .privacy ul { margin:.5rem 0 1rem; padding-left:1.2rem; }
+  .projects { display:grid; grid-template-columns:repeat(auto-fit, minmax(18rem, 1fr)); gap:1.25rem; }
+  .project { display:flex; flex-direction:column; gap:.75rem; background:var(--surface); border:2px solid var(--outline); border-radius:1.25rem; padding:1.4rem 1.5rem; }
+  .project .head { display:flex; align-items:center; gap:.9rem; }
+  .project svg { width:3.25rem; height:3.25rem; flex:none; }
+  .project h3 { margin:0; font-size:1.35rem; line-height:1.2; }
+  .project .kind { font-size:.9rem; font-weight:800; color:var(--muted); }
+  .project p { margin:0; color:var(--ink); }
+  .project .more { margin-top:auto; display:flex; flex-wrap:wrap; gap:1rem; }
+  footer { border-top:2px solid var(--outline); padding:1.75rem 0 2.5rem; color:var(--muted); font-size:.95rem; }
+  footer .wrap { display:flex; flex-wrap:wrap; justify-content:space-between; gap:.75rem; }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="home" href="./"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 456 456"><defs><clipPath id="r"><rect width="456" height="456" rx="100"/></clipPath></defs><g clip-path="url(#r)"><rect width="456" height="456" fill="#25C1BA"/><circle cx="228" cy="228" r="170" fill="#3FCFC8"/><g transform="rotate(-8 228 228)"><rect x="138" y="108" width="180" height="240" rx="30" fill="#583BC7" stroke="#022F85" stroke-width="10"/><rect x="156" y="126" width="144" height="204" rx="18" fill="#6E52D9"/></g><path d="M168 196 H288 A22 22 0 0 1 310 218 V262 A22 22 0 0 1 288 284 H226 L196 310 V284 H168 A22 22 0 0 1 146 262 V218 A22 22 0 0 1 168 196 Z" fill="#FFFFFF" stroke="#022F85" stroke-width="8" stroke-linejoin="round"/><circle cx="192" cy="240" r="11" fill="#022F85"/><circle cx="228" cy="240" r="11" fill="#022F85"/><circle cx="264" cy="240" r="11" fill="#022F85"/><path d="M318 124 Q323 148 344 150 Q323 152 318 176 Q313 152 292 150 Q313 148 318 124 Z" fill="#FDDE37" stroke="#022F85" stroke-width="6" stroke-linejoin="round"/><path d="M146 300 L155 318 L175 321 L160.5 335 L164 355 L146 345.5 L128 355 L131.5 335 L117 321 L137 318 Z" fill="#FDDE37" stroke="#022F85" stroke-width="5" stroke-linejoin="round"/></g></svg>Between Us</a>
+      <div class="links"><a href="#screenshots">Screenshots</a><a href="#details">Details</a><a href="#projects">Other projects</a><a href="../privacidad/#en">Privacy</a><a href="../" lang="es">Español</a></div>
+    </nav>
+    <div class="hero">
+      <div class="hero-text">
+        <span class="kicker">Android app · Coming soon</span><br>
+        <h1 class="brand" aria-label="Between Us">Between<span>Us</span></h1>
+        <p class="tagline">One question can change a conversation.</p>
+        <p class="lead">Question cards for real conversations with family, partners and friends. At the dinner table, in the car or at bedtime, one question turns “how was your day?” into a conversation where everyone gets to know each other better.</p>
+        <div class="actions">
+          <div class="play" role="img" aria-label="Coming soon to Google Play"><svg width="24" height="26" viewBox="0 0 26 28" aria-hidden="true"><path d="M1.2 0.6 L14.6 14 L1.2 27.4 C0.7 27.1 0.4 26.5 0.4 25.8 V2.2 C0.4 1.5 0.7 0.9 1.2 0.6 Z" fill="#00A0FF"/><path d="M19.1 9.5 L14.6 14 L1.2 0.6 C1.7 0.3 2.4 0.3 3 0.7 Z" fill="#00D26A"/><path d="M19.1 18.5 L3 27.3 C2.4 27.7 1.7 27.7 1.2 27.4 L14.6 14 Z" fill="#FF3A44"/><path d="M19.1 9.5 L24.2 12.3 C25.6 13.1 25.6 14.9 24.2 15.7 L19.1 18.5 L14.6 14 Z" fill="#FFC800"/></svg><span><small>Coming soon to</small><b>Google Play</b></span></div>
+          <a class="btn" href="../privacidad/#en">Privacy policy</a>
+        </div>
+      </div>
+      <div class="hero-card" aria-hidden="true"><div class="card"><div class="face"><span class="chip">Family</span><div class="q">What little thing someone in the family does makes your day?</div></div></div></div>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <section id="screenshots">
+      <h2>Take a look</h2>
+      <p class="sub">Choose what to talk about, set up the session and take turns with the cards. It works offline, with no account and no ads.</p>
+      <div class="shots"><figure><img src="../img/en-1-home.jpg" alt="Home: choose what to talk about" width="540" height="1200" loading="lazy"><figcaption>Home: choose what to talk about</figcaption></figure><figure><img src="../img/en-2-categories.jpg" alt="Categories and topics" width="540" height="1200" loading="lazy"><figcaption>Categories and topics</figcaption></figure><figure><img src="../img/en-3-card.jpg" alt="A conversation card" width="540" height="1200" loading="lazy"><figcaption>A conversation card</figcaption></figure><figure><img src="../img/en-4-trivia.jpg" alt="Trivia with the answer" width="540" height="1200" loading="lazy"><figcaption>Trivia with the answer</figcaption></figure></div>
+    </section>
+    <section id="details">
+      <h2>Why we made it</h2>
+      <p class="sub">Between work, school and screens, it’s easy to spend the day together without really talking. Between Us takes the first step: one question so everyone shares something about themselves while the others listen.</p>
+      <div class="stats"><div class="stat"><b>2,824</b>cards</div><div class="stat"><b>5</b>categories</div><div class="stat"><b>45</b>topics</div><div class="stat"><b>2</b>languages</div></div>
+      <div class="cols"><div class="box"><h3>In everyday life</h3><ul><li>Fewer screens at the table and more conversation between parents and kids.</li><li>Age-based questions, from age 4, so kids can join in.</li><li>Short sessions that fit after dinner, on a drive or at bedtime.</li><li>Topics for couples (16+), for learning your grandparents’ life story, and trivia to play as a group.</li></ul></div><div class="box"><h3>What it does</h3><ul><li>Five categories: Family, Kids and teens, Couples, Life story and General knowledge.</li><li>Filters by topic, age range and depth, from icebreakers to emotional connection.</li><li>Favorites to come back to the cards you liked most, and trivia with answers.</li><li>Free version with 1,060 cards; the full version unlocks with a one-time payment, no subscription.</li></ul></div><div class="box"><h3>How it’s built</h3><ul><li>Native Android app built with .NET MAUI and C#, MVVM architecture and a UI-independent core.</li><li>All content ships inside the app: no server or connection needed.</li><li>Interface and cards in Spanish and English, following the phone’s language or the one you pick in Settings.</li><li>Specification and architecture decisions written before the code, with 283 automated tests.</li></ul></div></div>
+    </section>
+    <section>
+      <div class="privacy">
+        <h2>Your privacy</h2>
+        <ul><li>No account, email or exact age required.</li><li>No ads, no analytics, no tracking.</li><li>Your favorites and preferences stay on your phone.</li><li>The optional purchase is processed by Google Play; we never receive your payment details.</li></ul>
+        <a href="../privacidad/#en">Read the full privacy policy</a>
+      </div>
+    </section>
+    <section id="projects">
+      <h2>Other SonoraLab projects</h2>
+      <p class="sub">What we build for companies, we also use at home. These apps are in Spanish.</p>
+      <div class="projects"><article class="project"><div class="head"><svg viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="112" fill="#2C64C7"/><circle cx="256" cy="256" r="206" fill="#3A73DB"/><circle cx="318" cy="214" r="104" fill="#C77700"/><circle cx="318" cy="204" r="104" fill="#F2B231"/><circle cx="318" cy="204" r="80" fill="none" stroke="#DB9418" stroke-width="9"/><circle cx="226" cy="290" r="134" fill="#C77700"/><circle cx="226" cy="276" r="134" fill="#FFC93C"/><circle cx="226" cy="276" r="106" fill="none" stroke="#F0A81E" stroke-width="10"/><path d="M226 188v176" stroke="#A85F00" stroke-width="22" stroke-linecap="round"/><path d="M268 226c-12-18-36-26-56-22-20 4-32 18-30 34 3 22 30 26 50 31 22 6 40 14 40 36 0 20-20 34-44 34-22 0-40-10-50-26" fill="none" stroke="#A85F00" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/></svg><div><div class="kind">Web app for families</div><h3>Mesada familiar</h3></div></div><p>Kids check off their chores on their phone and each one becomes a star. Every Saturday the week closes automatically: part goes to savings and the rest is their allowance.</p><div class="more"><a href="https://tracker.sonoralab.net/conoce">Learn about Mesada familiar</a></div></article><article class="project"><div class="head"><svg viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="112" fill="#2F5D46"/><circle cx="256" cy="256" r="134" fill="none" stroke="#FFFFFF" stroke-width="15"/><text x="256" y="256" dy="0.35em" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="194" fill="#FFFFFF">$</text></svg><div><div class="kind">Web app for the household</div><h3>Finanzas del hogar</h3></div></div><p>Log expenses from your phone in seconds, set budgets by category with alerts, and close each month by reconciling balances and watching net worth grow, in pesos and dollars.</p><div class="more"><a href="https://finanzas.sonoralab.net/conoce/en">Learn about Finanzas del hogar</a></div></article></div>
+      <p style="margin-top:1.25rem"><a href="https://sonoralab.net/en/#proyectos">See all projects at sonoralab.net</a></p>
+    </section>
+  </div>
+</main>
+<footer>
+  <div class="wrap">
+    <span>Between Us is a project by <a href="https://sonoralab.net/en/">SonoraLab</a> · Hermosillo, Sonora, México</span>
+    <span>Contact: <a href="mailto:sonoralabshmo@gmail.com">sonoralabshmo@gmail.com</a></span>
+  </div>
+</footer>
+</body>
+</html>

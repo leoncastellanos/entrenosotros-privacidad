@@ -1,5 +1,9 @@
-# Entre Nosotros · Política de privacidad
+# Entre Nosotros (Between Us)
 
-Página pública de la política de privacidad de la app Entre Nosotros (Android).
+Sitio público de la app Entre Nosotros para Android: página de la app en español e inglés y política de privacidad.
 
-https://leoncastellanos.github.io/entrenosotros-privacidad/
+- App (español): https://betweenus.sonoralab.net/
+- App (English): https://betweenus.sonoralab.net/en/
+- Política de privacidad / Privacy policy: https://betweenus.sonoralab.net/privacidad/
+
+Se publica con GitHub Pages desde la rama `main`.
